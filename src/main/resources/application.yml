@@ -1,0 +1,8 @@
+grpc:
+  client:
+    stockService:
+      address: "static://localhost:9090"
+      negotiationType: PLAINTEXT
+    stockStreamingService:
+      address: "static://localhost:9090"
+      negotiationType: PLAINTEXT

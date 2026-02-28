@@ -1,0 +1,1 @@
+Stock Client Application : gRPC Client
